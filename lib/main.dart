@@ -20,7 +20,6 @@ import 'blocs/task/task_bloc.dart';
 import 'repositories/task_repository.dart';
 
 import 'screens/login_screen.dart';
-
 void main() {
   runApp(MyApp());
 }
