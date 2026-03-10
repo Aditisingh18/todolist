@@ -25,7 +25,6 @@ class TaskBloc extends Bloc<TaskEvent, TaskState> {
         emit(TaskError(e.toString()));
       }
     });
-
     on<AddTask>((event, emit) async {
 
       await repository.addTask(event.userId, event.title);

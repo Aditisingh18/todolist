@@ -2,7 +2,6 @@ import 'dart:convert';
 import 'package:http/http.dart' as http;
 
 class AuthService {
-
   final String apiKey = "YOUR_FIREBASE_API_KEY";
 
   Future<String> login(String email, String password) async {

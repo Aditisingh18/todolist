@@ -104,7 +104,6 @@ class _HomeScreenState extends State<HomeScreen> {
 
                   TextButton(
                     onPressed: () {
-
                       context.read<TaskBloc>().add(
                         AddTask(widget.userId, controller.text),
                       );

@@ -14,7 +14,6 @@ class LoadTasks extends TaskEvent {
 class AddTask extends TaskEvent {
   final String userId;
   final String title;
-
   AddTask(this.userId, this.title);
 }
 

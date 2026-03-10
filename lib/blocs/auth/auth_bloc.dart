@@ -30,7 +30,6 @@ class AuthBloc extends Bloc<AuthEvent, AuthState> {
     on<SignupEvent>((event, emit) async {
 
       emit(AuthLoading());
-
       try {
 
         await repository.signup(event.email, event.password);

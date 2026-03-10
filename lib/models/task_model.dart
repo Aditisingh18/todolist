@@ -16,7 +16,6 @@ class Task {
       completed: json['completed'],
     );
   }
-
   Map<String, dynamic> toJson() {
     return {
       "title": title,

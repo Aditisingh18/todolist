@@ -11,7 +11,6 @@ class LoginEvent extends AuthEvent {
 
   LoginEvent(this.email, this.password);
 }
-
 class SignupEvent extends AuthEvent {
   final String email;
   final String password;

@@ -2,7 +2,6 @@ import '../models/task_model.dart';
 import '../services/task_service.dart';
 
 class TaskRepository {
-
   final TaskService service = TaskService();
 
   Future<List<Task>> fetchTasks(String userId) {

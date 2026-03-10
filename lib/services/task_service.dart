@@ -37,7 +37,6 @@ class TaskService {
 
   Future<void> toggleTask(
       String userId, String taskId, bool completed) async {
-
     final url = "$baseUrl/tasks/$userId/$taskId.json";
 
     await http.patch(

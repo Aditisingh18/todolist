@@ -18,7 +18,6 @@ class TaskTile extends StatelessWidget {
 
     return ListTile(
       title: Text(task.title),
-
       leading: Checkbox(
         value: task.completed,
         onChanged: (_) => onToggle(),
